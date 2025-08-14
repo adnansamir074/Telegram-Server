@@ -25,7 +25,8 @@ app.post("/send-message", async (req, res) => {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           chat_id: CHAT_ID,
-          text: text
+          text: text,
+  disable_web_page_preview: true
         })
       }
     );
